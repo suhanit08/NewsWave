@@ -3,6 +3,7 @@ import { useApp } from '../context/AppContext'
 import { useNews } from '../hooks/useNews'
 import { CHANNELS } from '../services/newsApi'
 import NewsCard from './NewsCard'
+import { getNews } from "../services/newsApi";
 
 function SkeletonCard({ tall }) {
   return (
