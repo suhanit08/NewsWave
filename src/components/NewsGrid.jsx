@@ -1,9 +1,8 @@
 import { useState } from 'react'
 import { useApp } from '../context/AppContext'
 import { useNews } from '../hooks/useNews'
-import { CHANNELS } from '../services/newsApi'
+import { CHANNELS } from '../Service/newsApi'
 import NewsCard from './NewsCard'
-import { getNews } from "../services/newsApi";
 
 function SkeletonCard({ tall }) {
   return (
